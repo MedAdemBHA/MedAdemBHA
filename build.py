@@ -102,17 +102,18 @@ SANS = "-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-seri
 
 STYLE = f"""
 <style>
-  .paper {{ fill: #f4f7fb; }}
-  .minor {{ stroke: #dbe5f2; }}
-  .major {{ stroke: #c3d3e9; }}
-  .ink {{ fill: #10355f; }}
-  .ink-s {{ stroke: #10355f; }}
-  .soft {{ fill: #4a6b92; }}
-  .soft-s {{ stroke: #7f9cc0; }}
-  .accent {{ fill: #1f6feb; }}
-  .accent-s {{ stroke: #1f6feb; }}
-  .tag {{ fill: #10355f; }}
-  .tag-t {{ fill: #f4f7fb; }}
+  .paper {{ fill: #fcfcfd; }}
+  .minor {{ stroke: #eef1f5; }}
+  .major {{ stroke: #e1e6ee; }}
+  .ink {{ fill: #1b2433; }}
+  .ink-s {{ stroke: #c9d1dc; }}
+  .soft {{ fill: #5d6b7e; }}
+  .soft-s {{ stroke: #d5dbe4; }}
+  .accent {{ fill: #2f6fdb; }}
+  .accent-s {{ stroke: #2f6fdb; }}
+  .tag {{ fill: #1b2433; }}
+  .pen {{ stroke: #1b2433; }}
+  .tag-t {{ fill: #fcfcfd; }}
   .mono {{ font-family: {MONO}; }}
   .sans {{ font-family: {SANS}; }}
   .draw {{ stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.6s cubic-bezier(.4,0,.2,1) forwards; }}
@@ -133,17 +134,18 @@ STYLE = f"""
     .scan {{ display: none; }}
   }}
   @media (prefers-color-scheme: dark) {{
-    .paper {{ fill: #0d2c55; }}
-    .minor {{ stroke: #16396a; }}
-    .major {{ stroke: #1f4a85; }}
-    .ink {{ fill: #eaf2ff; }}
-    .ink-s {{ stroke: #eaf2ff; }}
-    .soft {{ fill: #9fbbe0; }}
-    .soft-s {{ stroke: #6f94c6; }}
-    .accent {{ fill: #7cc4ff; }}
-    .accent-s {{ stroke: #7cc4ff; }}
-    .tag {{ fill: #eaf2ff; }}
-    .tag-t {{ fill: #0d2c55; }}
+    .paper {{ fill: #0f141b; }}
+    .minor {{ stroke: #151b24; }}
+    .major {{ stroke: #1b2330; }}
+    .ink {{ fill: #e6ebf2; }}
+    .ink-s {{ stroke: #2c3644; }}
+    .soft {{ fill: #8b97a8; }}
+    .soft-s {{ stroke: #262f3c; }}
+    .accent {{ fill: #6cb0ff; }}
+    .accent-s {{ stroke: #6cb0ff; }}
+    .tag {{ fill: #e6ebf2; }}
+    .pen {{ stroke: #c3cdda; }}
+    .tag-t {{ fill: #0f141b; }}
   }}
 </style>"""
 
@@ -156,10 +158,10 @@ def svg(w, h, body, title):
 
 def grid(w, h):
     lines = []
-    for x in range(0, w, 12):
-        lines.append(f'<line class="{"major" if x % 60 == 0 else "minor"}" x1="{x}" y1="0" x2="{x}" y2="{h}" stroke-width="1"/>')
-    for y in range(0, h, 12):
-        lines.append(f'<line class="{"major" if y % 60 == 0 else "minor"}" x1="0" y1="{y}" x2="{w}" y2="{y}" stroke-width="1"/>')
+    for x in range(0, w, 24):
+        lines.append(f'<line class="{"major" if x % 120 == 0 else "minor"}" x1="{x}" y1="0" x2="{x}" y2="{h}" stroke-width="1"/>')
+    for y in range(0, h, 24):
+        lines.append(f'<line class="{"major" if y % 120 == 0 else "minor"}" x1="0" y1="{y}" x2="{w}" y2="{y}" stroke-width="1"/>')
     return "".join(lines)
 
 
@@ -202,7 +204,7 @@ GLYPHS = {
 
 def glyph(kind, x, y, scale=1.0):
     body = GLYPHS[kind].replace("<path ", '<path class="draw2" pathLength="1400" ').replace("<rect ", '<rect class="draw2" pathLength="1400" ').replace("<circle ", '<circle class="draw2" pathLength="1400" ')
-    return (f'<g transform="translate({x} {y}) scale({scale})" class="ink-s" fill="none" stroke-width="2" '
+    return (f'<g transform="translate({x} {y}) scale({scale})" class="pen" fill="none" stroke-width="2" '
             f'stroke-linecap="round" stroke-linejoin="round">{body}</g>')
 
 
@@ -239,7 +241,7 @@ def hero():
         iso.append(f'<path d="M{cx - 70} {y} V{y + 22} L{cx} {y + 52} L{cx + 70} {y + 22} V{y}" fill="none"/>')
         iso.append(f'<circle cx="{cx + 30}" cy="{y + 32}" r="3"/>')
     iso = [p.replace("<path ", '<path class="draw2" pathLength="1400" ') for p in iso]
-    b.append(f'<g class="ink-s" stroke-width="1.6" stroke-linejoin="round">{"".join(iso)}</g>')
+    b.append(f'<g class="pen" stroke-width="1.6" stroke-linejoin="round">{"".join(iso)}</g>')
     b.append(f'<circle class="accent-s" cx="{cx}" cy="{cy + 40}" r="118" fill="none" stroke-width="1" stroke-dasharray="4 6"/>')
     b.append(f'<g class="spin" style="transform-origin:{cx}px {cy + 40}px">'
              f'<path class="accent-s" d="M{cx + 84} {cy - 44} A118 118 0 0 1 {cx + 117} {cy + 26}" fill="none" stroke-width="3" stroke-linecap="round"/>'

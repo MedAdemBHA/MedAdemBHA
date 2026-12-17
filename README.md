@@ -9,7 +9,7 @@
 
 <img src="assets/stats.svg" width="100%" alt="GitHub numbers: contributions, streak, projects, stars and followers">
 
-<img src="https://komarev.com/ghpvc/?username=MedAdemBHA&label=PROFILE%20VIEWS&color=10355f&style=flat-square" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=MedAdemBHA&label=PROFILE%20VIEWS&color=5d6b7e&style=flat-square" alt="Profile views">
 
 <br><br>
 
