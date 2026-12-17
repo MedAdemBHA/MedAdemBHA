@@ -40,7 +40,7 @@ ABOUT = [
     "Full-stack product engineer from Tunisia with 3+ years shipping production platforms in fintech, delivery, recruitment and marketplaces.",
     "I own features end to end: API design and database schema, then the interface, CI/CD and monitoring.",
     "I like the parts most people skip: multi-role permissions, billing lifecycles, and Arabic right-to-left interfaces that really work.",
-    "I build and run two products, Monasabty and Suivi, and work as a frontend engineer at Astrolab Group.",
+    "I build and run two products of my own, an events marketplace and a coaching platform, and work as a frontend engineer at Astrolab Group.",
     "In the open I make tools for AI coding agents and small, careful desktop apps.",
     "I speak Arabic, French and English.",
 ]
@@ -65,9 +65,9 @@ FOCUS = [("5,309", "contributions in the last year"), ("2", "products I run in p
 
 # (drawing number, title, what it is, specs, status, glyph)
 PROJECTS = [
-    ("DWG-02", "Monasabty", "B2B marketplace for event services in Tunisia. 500+ verified providers",
+    ("DWG-02", "Events marketplace", "B2B marketplace for event services in Tunisia. 500+ verified providers",
      "NestJS · Next.js · Expo · PostgreSQL", "LIVE", "tent"),
-    ("DWG-03", "Suivi", "Coaching operations SaaS. One NestJS API, Flutter app and React dashboard",
+    ("DWG-03", "Coaching platform", "Coaching operations SaaS. One NestJS API, Flutter app and React dashboard",
      "NestJS · Prisma · BullMQ · Flutter", "LIVE", "chart"),
     ("DWG-04", "docflow", "Documentation memory for AI coding agents like Claude Code and Codex",
      "Shell · Markdown · MIT", "43 STARS", "docs"),
@@ -88,10 +88,10 @@ STACK = [
 # revision history: (rev, date, change)
 REVISIONS = [
     ("F", "2026", "Building Satchel, an open-source clipboard app for every desktop"),
-    ("E", "2025", "Founded Suivi; moved it from a Supabase MVP to a self-hosted NestJS stack"),
+    ("E", "2025", "Founded a coaching SaaS; moved it from a Supabase MVP to a self-hosted NestJS stack"),
     ("D", "2025", "Engineering degree in software engineering, EPI Sousse"),
     ("C", "2024", "Frontend engineer at Astrolab Group: fintech, delivery, recruitment"),
-    ("B", "2024", "Co-founded Monasabty as lead engineer"),
+    ("B", "2024", "Co-founded a B2B events marketplace as lead engineer"),
     ("A", "2022", "First production platform shipped"),
 ]
 
@@ -233,25 +233,36 @@ def hero():
     b.append(dim_h(28, 470, 66, "SHIPPING SINCE 2022"))
 
     # isometric part on the right: a stacked server, drawn like a part
-    cx, cy = 690, 150
+    # isometric part on the right: three stacked server units, drawn back to front
+    # with filled faces so the upper units hide the lines behind them
+    cx, cy, R = 690, 157, 92          # figure center and radius of the dial
+    y0, step, depth, half, rise = 112, 34, 22, 70, 30
     iso = []
-    for k in range(3):
-        y = cy + k * 34
-        iso.append(f'<path d="M{cx - 70} {y} L{cx} {y - 30} L{cx + 70} {y} L{cx} {y + 30} Z" fill="none"/>')
-        iso.append(f'<path d="M{cx - 70} {y} V{y + 22} L{cx} {y + 52} L{cx + 70} {y + 22} V{y}" fill="none"/>')
-        iso.append(f'<circle cx="{cx + 30}" cy="{y + 32}" r="3"/>')
-    iso = [p.replace("<path ", '<path class="draw2" pathLength="1400" ') for p in iso]
-    b.append(f'<g class="pen" stroke-width="1.6" stroke-linejoin="round">{"".join(iso)}</g>')
-    b.append(f'<circle class="accent-s" cx="{cx}" cy="{cy + 40}" r="118" fill="none" stroke-width="1" stroke-dasharray="4 6"/>')
-    b.append(f'<g class="spin" style="transform-origin:{cx}px {cy + 40}px">'
-             f'<path class="accent-s" d="M{cx + 84} {cy - 44} A118 118 0 0 1 {cx + 117} {cy + 26}" fill="none" stroke-width="3" stroke-linecap="round"/>'
-             f'<circle class="accent" cx="{cx + 117}" cy="{cy + 26}" r="4"/></g>')
+    for k in (2, 1, 0):               # bottom unit first
+        y = y0 + k * step
+        top = f"M{cx - half} {y} L{cx} {y - rise} L{cx + half} {y} L{cx} {y + rise} Z"
+        left = f"M{cx - half} {y} L{cx} {y + rise} V{y + rise + depth} L{cx - half} {y + depth} Z"
+        right = f"M{cx} {y + rise} L{cx + half} {y} V{y + depth} L{cx} {y + rise + depth} Z"
+        for d in (left, right, top):
+            iso.append(f'<path class="paper draw2" pathLength="1400" d="{d}"/>')
+        # status light and two vents on the front-right face
+        iso.append(f'<circle class="accent" cx="{cx + 52}" cy="{y + 20}" r="2.6"/>')
+        for v in (14, 26):
+            iso.append(f'<path d="M{cx + v - 6} {y + rise - v * rise / half + 8:.1f} l14 {-14 * rise / half:.1f}" fill="none"/>')
+    b.append(f'<g class="pen" stroke-width="1.5" stroke-linejoin="round">{"".join(iso)}</g>')
+    b.append(f'<circle class="accent-s" cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke-width="1" stroke-dasharray="4 6"/>')
+    import math
+    p1 = (cx + R * math.cos(math.radians(-60)), cy + R * math.sin(math.radians(-60)))
+    p2 = (cx + R * math.cos(math.radians(-15)), cy + R * math.sin(math.radians(-15)))
+    b.append(f'<g class="spin" style="transform-origin:{cx}px {cy}px">'
+             f'<path class="accent-s" d="M{p1[0]:.1f} {p1[1]:.1f} A{R} {R} 0 0 1 {p2[0]:.1f} {p2[1]:.1f}" fill="none" stroke-width="3" stroke-linecap="round"/>'
+             f'<circle class="accent" cx="{p2[0]:.1f}" cy="{p2[1]:.1f}" r="4"/></g>')
     b.append(f'<g class="scan" style="--w:{W}px"><rect class="accent" x="0" y="53" width="2" height="208" opacity="0.5"/>'
              f'<rect class="accent" x="-30" y="53" width="30" height="208" opacity="0.06"/></g>')
     b.append(f'<circle class="accent blink" cx="{W - 34}" cy="34" r="4"/>')
     b.append(text(W - 44, 38, "AVAILABLE FOR WORK", 10, "accent", weight=700, anchor="end", spacing=1))
-    b.append(text(cx + 96, cy - 64, "FIG 1.0", 10, "accent", weight=600))
-    b.append(text(cx + 96, cy - 51, "API · WEB · MOBILE", 10, "soft"))
+    b.append(text(W - 28, 80, "FIG 1.0", 10, "accent", weight=600, anchor="end"))
+    b.append(text(W - 28, 93, "API · WEB · MOBILE", 10, "soft", anchor="end"))
 
     # title block
     ty = 262
@@ -529,7 +540,7 @@ def main():
     for num, label, value in LINKS:
         files[f"link-{label.lower()}.svg"] = link(num, label, value)
     for p in PROJECTS:
-        files[f"card-{p[1].lower()}.svg"] = card(*p)
+        files[f"card-{p[1].lower().split()[0]}.svg"] = card(*p)
     for name, content in files.items():
         (OUT / name).write_text(content)
     print(f"wrote {len(files)} images to {OUT}")

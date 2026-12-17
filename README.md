@@ -20,8 +20,8 @@
 
 <img src="assets/head-projects.svg" width="100%" alt="Sheet 02: Selected drawings">
 
-<a href="https://monasabty.com"><img src="assets/card-monasabty.svg" width="49%" alt="Monasabty"></a>
-<a href="https://suivi.tn"><img src="assets/card-suivi.svg" width="49%" alt="Suivi"></a>
+<img src="assets/card-events.svg" width="49%" alt="Events marketplace: B2B marketplace for event services">
+<img src="assets/card-coaching.svg" width="49%" alt="Coaching platform: coaching operations SaaS">
 <a href="https://github.com/MedAdemBHA/satchel"><img src="assets/card-satchel.svg" width="49%" alt="Satchel"></a>
 <a href="https://github.com/MedAdemBHA/docflow"><img src="assets/card-docflow.svg" width="49%" alt="docflow"></a>
 
