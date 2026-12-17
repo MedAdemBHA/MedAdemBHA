@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" role="img" aria-label="Suivi: Coaching operations SaaS. One NestJS API, Flutter app and React dashboard"><title>Suivi: Coaching operations SaaS. One NestJS API, Flutter app and React dashboard</title>
+<style>
+  .paper { fill: #f4f7fb; }
+  .minor { stroke: #dbe5f2; }
+  .major { stroke: #c3d3e9; }
+  .ink { fill: #10355f; }
+  .ink-s { stroke: #10355f; }
+  .soft { fill: #4a6b92; }
+  .soft-s { stroke: #7f9cc0; }
+  .accent { fill: #1f6feb; }
+  .accent-s { stroke: #1f6feb; }
+  .tag { fill: #10355f; }
+  .tag-t { fill: #f4f7fb; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .draw { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.6s cubic-bezier(.4,0,.2,1) forwards; }
+  .draw2 { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.2s cubic-bezier(.4,0,.2,1) .5s forwards; }
+  .spin { animation: spin 24s linear infinite; }
+  .scan { animation: scan 7s ease-in-out infinite; }
+  .grow { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow 1.4s cubic-bezier(.2,.7,.2,1) forwards; }
+  .rise { opacity: 0; animation: rise .7s ease-out forwards; }
+  .blink { animation: blink 1.6s steps(2, start) infinite; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes scan { 0% { transform: translateX(-40px); opacity: 0; } 15% { opacity: .9; } 85% { opacity: .9; } 100% { transform: translateX(var(--w, 900px)); opacity: 0; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { to { visibility: hidden; } }
+  @media (prefers-reduced-motion: reduce) {
+    .draw, .draw2, .spin, .scan, .grow, .rise, .blink { animation: none; stroke-dashoffset: 0; transform: none; opacity: 1; }
+    .scan { display: none; }
+  }
+  @media (prefers-color-scheme: dark) {
+    .paper { fill: #0d2c55; }
+    .minor { stroke: #16396a; }
+    .major { stroke: #1f4a85; }
+    .ink { fill: #eaf2ff; }
+    .ink-s { stroke: #eaf2ff; }
+    .soft { fill: #9fbbe0; }
+    .soft-s { stroke: #6f94c6; }
+    .accent { fill: #7cc4ff; }
+    .accent-s { stroke: #7cc4ff; }
+    .tag { fill: #eaf2ff; }
+    .tag-t { fill: #0d2c55; }
+  }
+</style><rect class="paper" width="440" height="210" rx="6"/><line class="major" x1="0" y1="0" x2="0" y2="210" stroke-width="1"/><line class="minor" x1="12" y1="0" x2="12" y2="210" stroke-width="1"/><line class="minor" x1="24" y1="0" x2="24" y2="210" stroke-width="1"/><line class="minor" x1="36" y1="0" x2="36" y2="210" stroke-width="1"/><line class="minor" x1="48" y1="0" x2="48" y2="210" stroke-width="1"/><line class="major" x1="60" y1="0" x2="60" y2="210" stroke-width="1"/><line class="minor" x1="72" y1="0" x2="72" y2="210" stroke-width="1"/><line class="minor" x1="84" y1="0" x2="84" y2="210" stroke-width="1"/><line class="minor" x1="96" y1="0" x2="96" y2="210" stroke-width="1"/><line class="minor" x1="108" y1="0" x2="108" y2="210" stroke-width="1"/><line class="major" x1="120" y1="0" x2="120" y2="210" stroke-width="1"/><line class="minor" x1="132" y1="0" x2="132" y2="210" stroke-width="1"/><line class="minor" x1="144" y1="0" x2="144" y2="210" stroke-width="1"/><line class="minor" x1="156" y1="0" x2="156" y2="210" stroke-width="1"/><line class="minor" x1="168" y1="0" x2="168" y2="210" stroke-width="1"/><line class="major" x1="180" y1="0" x2="180" y2="210" stroke-width="1"/><line class="minor" x1="192" y1="0" x2="192" y2="210" stroke-width="1"/><line class="minor" x1="204" y1="0" x2="204" y2="210" stroke-width="1"/><line class="minor" x1="216" y1="0" x2="216" y2="210" stroke-width="1"/><line class="minor" x1="228" y1="0" x2="228" y2="210" stroke-width="1"/><line class="major" x1="240" y1="0" x2="240" y2="210" stroke-width="1"/><line class="minor" x1="252" y1="0" x2="252" y2="210" stroke-width="1"/><line class="minor" x1="264" y1="0" x2="264" y2="210" stroke-width="1"/><line class="minor" x1="276" y1="0" x2="276" y2="210" stroke-width="1"/><line class="minor" x1="288" y1="0" x2="288" y2="210" stroke-width="1"/><line class="major" x1="300" y1="0" x2="300" y2="210" stroke-width="1"/><line class="minor" x1="312" y1="0" x2="312" y2="210" stroke-width="1"/><line class="minor" x1="324" y1="0" x2="324" y2="210" stroke-width="1"/><line class="minor" x1="336" y1="0" x2="336" y2="210" stroke-width="1"/><line class="minor" x1="348" y1="0" x2="348" y2="210" stroke-width="1"/><line class="major" x1="360" y1="0" x2="360" y2="210" stroke-width="1"/><line class="minor" x1="372" y1="0" x2="372" y2="210" stroke-width="1"/><line class="minor" x1="384" y1="0" x2="384" y2="210" stroke-width="1"/><line class="minor" x1="396" y1="0" x2="396" y2="210" stroke-width="1"/><line class="minor" x1="408" y1="0" x2="408" y2="210" stroke-width="1"/><line class="major" x1="420" y1="0" x2="420" y2="210" stroke-width="1"/><line class="minor" x1="432" y1="0" x2="432" y2="210" stroke-width="1"/><line class="major" x1="0" y1="0" x2="440" y2="0" stroke-width="1"/><line class="minor" x1="0" y1="12" x2="440" y2="12" stroke-width="1"/><line class="minor" x1="0" y1="24" x2="440" y2="24" stroke-width="1"/><line class="minor" x1="0" y1="36" x2="440" y2="36" stroke-width="1"/><line class="minor" x1="0" y1="48" x2="440" y2="48" stroke-width="1"/><line class="major" x1="0" y1="60" x2="440" y2="60" stroke-width="1"/><line class="minor" x1="0" y1="72" x2="440" y2="72" stroke-width="1"/><line class="minor" x1="0" y1="84" x2="440" y2="84" stroke-width="1"/><line class="minor" x1="0" y1="96" x2="440" y2="96" stroke-width="1"/><line class="minor" x1="0" y1="108" x2="440" y2="108" stroke-width="1"/><line class="major" x1="0" y1="120" x2="440" y2="120" stroke-width="1"/><line class="minor" x1="0" y1="132" x2="440" y2="132" stroke-width="1"/><line class="minor" x1="0" y1="144" x2="440" y2="144" stroke-width="1"/><line class="minor" x1="0" y1="156" x2="440" y2="156" stroke-width="1"/><line class="minor" x1="0" y1="168" x2="440" y2="168" stroke-width="1"/><line class="major" x1="0" y1="180" x2="440" y2="180" stroke-width="1"/><line class="minor" x1="0" y1="192" x2="440" y2="192" stroke-width="1"/><line class="minor" x1="0" y1="204" x2="440" y2="204" stroke-width="1"/><rect class="ink-s draw" x="10" y="10" width="420" height="190" fill="none" stroke-width="1.5" pathLength="1400"/><circle class="ink-s" cx="10" cy="10" r="5" fill="none" stroke-width="1"/><line class="ink-s" x1="1" y1="10" x2="19" y2="10" stroke-width="1"/><line class="ink-s" x1="10" y1="1" x2="10" y2="19" stroke-width="1"/><circle class="ink-s" cx="430" cy="10" r="5" fill="none" stroke-width="1"/><line class="ink-s" x1="421" y1="10" x2="439" y2="10" stroke-width="1"/><line class="ink-s" x1="430" y1="1" x2="430" y2="19" stroke-width="1"/><circle class="ink-s" cx="10" cy="200" r="5" fill="none" stroke-width="1"/><line class="ink-s" x1="1" y1="200" x2="19" y2="200" stroke-width="1"/><line class="ink-s" x1="10" y1="191" x2="10" y2="209" stroke-width="1"/><circle class="ink-s" cx="430" cy="200" r="5" fill="none" stroke-width="1"/><line class="ink-s" x1="421" y1="200" x2="439" y2="200" stroke-width="1"/><line class="ink-s" x1="430" y1="191" x2="430" y2="209" stroke-width="1"/><rect class="tag" x="22" y="24" width="64" height="22" rx="3"/><text x="54" y="39" class="tag-t mono" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0">DWG-03</text><text x="416" y="39" class="accent mono" font-size="11" font-weight="700" text-anchor="end" letter-spacing="1">LIVE</text><text x="22" y="80" class="ink sans" font-size="22" font-weight="800" text-anchor="start" letter-spacing="0">Suivi</text><text x="22" y="106" class="soft sans" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0">Coaching operations SaaS. One NestJS</text><text x="22" y="124" class="soft sans" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0">API, Flutter app and React dashboard</text><rect class="ink-s" x="328" y="64" width="88" height="88" fill="none" stroke-width="1"/><line class="soft-s" x1="372" y1="58" x2="372" y2="158" stroke-width="0.8" stroke-dasharray="3 3"/><line class="soft-s" x1="322" y1="108" x2="422" y2="108" stroke-width="0.8" stroke-dasharray="3 3"/><g transform="translate(340 76) scale(1.0)" class="ink-s" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="draw2" pathLength="1400" d="M8 56 H56 M8 56 V8"/><path class="draw2" pathLength="1400" d="M12 46 L24 34 L34 40 L52 18"/><circle class="draw2" pathLength="1400" cx="52" cy="18" r="3"/></g><line class="soft-s" x1="22" y1="170" x2="418" y2="170" stroke-width="1" stroke-dasharray="2 4"/><text x="22" y="190" class="soft mono" font-size="11" font-weight="400" text-anchor="start" letter-spacing="0">NestJS · Prisma · BullMQ · Flutter</text></svg>

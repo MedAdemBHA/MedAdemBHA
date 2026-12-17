@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="52" viewBox="0 0 216 52" role="img" aria-label="EMAIL: Write to me"><title>EMAIL: Write to me</title>
+<style>
+  .paper { fill: #f4f7fb; }
+  .minor { stroke: #dbe5f2; }
+  .major { stroke: #c3d3e9; }
+  .ink { fill: #10355f; }
+  .ink-s { stroke: #10355f; }
+  .soft { fill: #4a6b92; }
+  .soft-s { stroke: #7f9cc0; }
+  .accent { fill: #1f6feb; }
+  .accent-s { stroke: #1f6feb; }
+  .tag { fill: #10355f; }
+  .tag-t { fill: #f4f7fb; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .draw { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.6s cubic-bezier(.4,0,.2,1) forwards; }
+  .draw2 { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.2s cubic-bezier(.4,0,.2,1) .5s forwards; }
+  .spin { animation: spin 24s linear infinite; }
+  .scan { animation: scan 7s ease-in-out infinite; }
+  .grow { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow 1.4s cubic-bezier(.2,.7,.2,1) forwards; }
+  .rise { opacity: 0; animation: rise .7s ease-out forwards; }
+  .blink { animation: blink 1.6s steps(2, start) infinite; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes scan { 0% { transform: translateX(-40px); opacity: 0; } 15% { opacity: .9; } 85% { opacity: .9; } 100% { transform: translateX(var(--w, 900px)); opacity: 0; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { to { visibility: hidden; } }
+  @media (prefers-reduced-motion: reduce) {
+    .draw, .draw2, .spin, .scan, .grow, .rise, .blink { animation: none; stroke-dashoffset: 0; transform: none; opacity: 1; }
+    .scan { display: none; }
+  }
+  @media (prefers-color-scheme: dark) {
+    .paper { fill: #0d2c55; }
+    .minor { stroke: #16396a; }
+    .major { stroke: #1f4a85; }
+    .ink { fill: #eaf2ff; }
+    .ink-s { stroke: #eaf2ff; }
+    .soft { fill: #9fbbe0; }
+    .soft-s { stroke: #6f94c6; }
+    .accent { fill: #7cc4ff; }
+    .accent-s { stroke: #7cc4ff; }
+    .tag { fill: #eaf2ff; }
+    .tag-t { fill: #0d2c55; }
+  }
+</style><rect class="paper" width="216" height="52" rx="6"/><line class="major" x1="0" y1="0" x2="0" y2="52" stroke-width="1"/><line class="minor" x1="12" y1="0" x2="12" y2="52" stroke-width="1"/><line class="minor" x1="24" y1="0" x2="24" y2="52" stroke-width="1"/><line class="minor" x1="36" y1="0" x2="36" y2="52" stroke-width="1"/><line class="minor" x1="48" y1="0" x2="48" y2="52" stroke-width="1"/><line class="major" x1="60" y1="0" x2="60" y2="52" stroke-width="1"/><line class="minor" x1="72" y1="0" x2="72" y2="52" stroke-width="1"/><line class="minor" x1="84" y1="0" x2="84" y2="52" stroke-width="1"/><line class="minor" x1="96" y1="0" x2="96" y2="52" stroke-width="1"/><line class="minor" x1="108" y1="0" x2="108" y2="52" stroke-width="1"/><line class="major" x1="120" y1="0" x2="120" y2="52" stroke-width="1"/><line class="minor" x1="132" y1="0" x2="132" y2="52" stroke-width="1"/><line class="minor" x1="144" y1="0" x2="144" y2="52" stroke-width="1"/><line class="minor" x1="156" y1="0" x2="156" y2="52" stroke-width="1"/><line class="minor" x1="168" y1="0" x2="168" y2="52" stroke-width="1"/><line class="major" x1="180" y1="0" x2="180" y2="52" stroke-width="1"/><line class="minor" x1="192" y1="0" x2="192" y2="52" stroke-width="1"/><line class="minor" x1="204" y1="0" x2="204" y2="52" stroke-width="1"/><line class="major" x1="0" y1="0" x2="216" y2="0" stroke-width="1"/><line class="minor" x1="0" y1="12" x2="216" y2="12" stroke-width="1"/><line class="minor" x1="0" y1="24" x2="216" y2="24" stroke-width="1"/><line class="minor" x1="0" y1="36" x2="216" y2="36" stroke-width="1"/><line class="minor" x1="0" y1="48" x2="216" y2="48" stroke-width="1"/><rect class="ink-s" x="1" y="1" width="214" height="50" rx="5" fill="none" stroke-width="1.2"/><rect class="tag" x="10" y="14" width="30" height="24" rx="3"/><text x="25" y="30" class="tag-t mono" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0">03</text><text x="52" y="24" class="soft mono" font-size="10" font-weight="400" text-anchor="start" letter-spacing="1.5">EMAIL</text><text x="52" y="40" class="ink sans" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="0">Write to me</text><text x="202" y="30" class="accent mono" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0">↗</text></svg>

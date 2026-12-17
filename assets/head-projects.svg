@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Selected drawings"><title>Selected drawings</title>
+<style>
+  .paper { fill: #f4f7fb; }
+  .minor { stroke: #dbe5f2; }
+  .major { stroke: #c3d3e9; }
+  .ink { fill: #10355f; }
+  .ink-s { stroke: #10355f; }
+  .soft { fill: #4a6b92; }
+  .soft-s { stroke: #7f9cc0; }
+  .accent { fill: #1f6feb; }
+  .accent-s { stroke: #1f6feb; }
+  .tag { fill: #10355f; }
+  .tag-t { fill: #f4f7fb; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .draw { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.6s cubic-bezier(.4,0,.2,1) forwards; }
+  .draw2 { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.2s cubic-bezier(.4,0,.2,1) .5s forwards; }
+  .spin { animation: spin 24s linear infinite; }
+  .scan { animation: scan 7s ease-in-out infinite; }
+  .grow { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow 1.4s cubic-bezier(.2,.7,.2,1) forwards; }
+  .rise { opacity: 0; animation: rise .7s ease-out forwards; }
+  .blink { animation: blink 1.6s steps(2, start) infinite; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes scan { 0% { transform: translateX(-40px); opacity: 0; } 15% { opacity: .9; } 85% { opacity: .9; } 100% { transform: translateX(var(--w, 900px)); opacity: 0; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { to { visibility: hidden; } }
+  @media (prefers-reduced-motion: reduce) {
+    .draw, .draw2, .spin, .scan, .grow, .rise, .blink { animation: none; stroke-dashoffset: 0; transform: none; opacity: 1; }
+    .scan { display: none; }
+  }
+  @media (prefers-color-scheme: dark) {
+    .paper { fill: #0d2c55; }
+    .minor { stroke: #16396a; }
+    .major { stroke: #1f4a85; }
+    .ink { fill: #eaf2ff; }
+    .ink-s { stroke: #eaf2ff; }
+    .soft { fill: #9fbbe0; }
+    .soft-s { stroke: #6f94c6; }
+    .accent { fill: #7cc4ff; }
+    .accent-s { stroke: #7cc4ff; }
+    .tag { fill: #eaf2ff; }
+    .tag-t { fill: #0d2c55; }
+  }
+</style><rect class="paper" width="900" height="56" rx="6"/><line class="major" x1="0" y1="0" x2="0" y2="56" stroke-width="1"/><line class="minor" x1="12" y1="0" x2="12" y2="56" stroke-width="1"/><line class="minor" x1="24" y1="0" x2="24" y2="56" stroke-width="1"/><line class="minor" x1="36" y1="0" x2="36" y2="56" stroke-width="1"/><line class="minor" x1="48" y1="0" x2="48" y2="56" stroke-width="1"/><line class="major" x1="60" y1="0" x2="60" y2="56" stroke-width="1"/><line class="minor" x1="72" y1="0" x2="72" y2="56" stroke-width="1"/><line class="minor" x1="84" y1="0" x2="84" y2="56" stroke-width="1"/><line class="minor" x1="96" y1="0" x2="96" y2="56" stroke-width="1"/><line class="minor" x1="108" y1="0" x2="108" y2="56" stroke-width="1"/><line class="major" x1="120" y1="0" x2="120" y2="56" stroke-width="1"/><line class="minor" x1="132" y1="0" x2="132" y2="56" stroke-width="1"/><line class="minor" x1="144" y1="0" x2="144" y2="56" stroke-width="1"/><line class="minor" x1="156" y1="0" x2="156" y2="56" stroke-width="1"/><line class="minor" x1="168" y1="0" x2="168" y2="56" stroke-width="1"/><line class="major" x1="180" y1="0" x2="180" y2="56" stroke-width="1"/><line class="minor" x1="192" y1="0" x2="192" y2="56" stroke-width="1"/><line class="minor" x1="204" y1="0" x2="204" y2="56" stroke-width="1"/><line class="minor" x1="216" y1="0" x2="216" y2="56" stroke-width="1"/><line class="minor" x1="228" y1="0" x2="228" y2="56" stroke-width="1"/><line class="major" x1="240" y1="0" x2="240" y2="56" stroke-width="1"/><line class="minor" x1="252" y1="0" x2="252" y2="56" stroke-width="1"/><line class="minor" x1="264" y1="0" x2="264" y2="56" stroke-width="1"/><line class="minor" x1="276" y1="0" x2="276" y2="56" stroke-width="1"/><line class="minor" x1="288" y1="0" x2="288" y2="56" stroke-width="1"/><line class="major" x1="300" y1="0" x2="300" y2="56" stroke-width="1"/><line class="minor" x1="312" y1="0" x2="312" y2="56" stroke-width="1"/><line class="minor" x1="324" y1="0" x2="324" y2="56" stroke-width="1"/><line class="minor" x1="336" y1="0" x2="336" y2="56" stroke-width="1"/><line class="minor" x1="348" y1="0" x2="348" y2="56" stroke-width="1"/><line class="major" x1="360" y1="0" x2="360" y2="56" stroke-width="1"/><line class="minor" x1="372" y1="0" x2="372" y2="56" stroke-width="1"/><line class="minor" x1="384" y1="0" x2="384" y2="56" stroke-width="1"/><line class="minor" x1="396" y1="0" x2="396" y2="56" stroke-width="1"/><line class="minor" x1="408" y1="0" x2="408" y2="56" stroke-width="1"/><line class="major" x1="420" y1="0" x2="420" y2="56" stroke-width="1"/><line class="minor" x1="432" y1="0" x2="432" y2="56" stroke-width="1"/><line class="minor" x1="444" y1="0" x2="444" y2="56" stroke-width="1"/><line class="minor" x1="456" y1="0" x2="456" y2="56" stroke-width="1"/><line class="minor" x1="468" y1="0" x2="468" y2="56" stroke-width="1"/><line class="major" x1="480" y1="0" x2="480" y2="56" stroke-width="1"/><line class="minor" x1="492" y1="0" x2="492" y2="56" stroke-width="1"/><line class="minor" x1="504" y1="0" x2="504" y2="56" stroke-width="1"/><line class="minor" x1="516" y1="0" x2="516" y2="56" stroke-width="1"/><line class="minor" x1="528" y1="0" x2="528" y2="56" stroke-width="1"/><line class="major" x1="540" y1="0" x2="540" y2="56" stroke-width="1"/><line class="minor" x1="552" y1="0" x2="552" y2="56" stroke-width="1"/><line class="minor" x1="564" y1="0" x2="564" y2="56" stroke-width="1"/><line class="minor" x1="576" y1="0" x2="576" y2="56" stroke-width="1"/><line class="minor" x1="588" y1="0" x2="588" y2="56" stroke-width="1"/><line class="major" x1="600" y1="0" x2="600" y2="56" stroke-width="1"/><line class="minor" x1="612" y1="0" x2="612" y2="56" stroke-width="1"/><line class="minor" x1="624" y1="0" x2="624" y2="56" stroke-width="1"/><line class="minor" x1="636" y1="0" x2="636" y2="56" stroke-width="1"/><line class="minor" x1="648" y1="0" x2="648" y2="56" stroke-width="1"/><line class="major" x1="660" y1="0" x2="660" y2="56" stroke-width="1"/><line class="minor" x1="672" y1="0" x2="672" y2="56" stroke-width="1"/><line class="minor" x1="684" y1="0" x2="684" y2="56" stroke-width="1"/><line class="minor" x1="696" y1="0" x2="696" y2="56" stroke-width="1"/><line class="minor" x1="708" y1="0" x2="708" y2="56" stroke-width="1"/><line class="major" x1="720" y1="0" x2="720" y2="56" stroke-width="1"/><line class="minor" x1="732" y1="0" x2="732" y2="56" stroke-width="1"/><line class="minor" x1="744" y1="0" x2="744" y2="56" stroke-width="1"/><line class="minor" x1="756" y1="0" x2="756" y2="56" stroke-width="1"/><line class="minor" x1="768" y1="0" x2="768" y2="56" stroke-width="1"/><line class="major" x1="780" y1="0" x2="780" y2="56" stroke-width="1"/><line class="minor" x1="792" y1="0" x2="792" y2="56" stroke-width="1"/><line class="minor" x1="804" y1="0" x2="804" y2="56" stroke-width="1"/><line class="minor" x1="816" y1="0" x2="816" y2="56" stroke-width="1"/><line class="minor" x1="828" y1="0" x2="828" y2="56" stroke-width="1"/><line class="major" x1="840" y1="0" x2="840" y2="56" stroke-width="1"/><line class="minor" x1="852" y1="0" x2="852" y2="56" stroke-width="1"/><line class="minor" x1="864" y1="0" x2="864" y2="56" stroke-width="1"/><line class="minor" x1="876" y1="0" x2="876" y2="56" stroke-width="1"/><line class="minor" x1="888" y1="0" x2="888" y2="56" stroke-width="1"/><line class="major" x1="0" y1="0" x2="900" y2="0" stroke-width="1"/><line class="minor" x1="0" y1="12" x2="900" y2="12" stroke-width="1"/><line class="minor" x1="0" y1="24" x2="900" y2="24" stroke-width="1"/><line class="minor" x1="0" y1="36" x2="900" y2="36" stroke-width="1"/><line class="minor" x1="0" y1="48" x2="900" y2="48" stroke-width="1"/><line class="ink-s" x1="0" y1="44" x2="900" y2="44" stroke-width="1.5"/><rect class="tag" x="0" y="12" width="96" height="26" rx="3"/><text x="48" y="30" class="tag-t mono" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">SHEET 02</text><text x="112" y="32" class="ink sans" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0.5">Selected drawings</text><text x="894" y="32" class="soft mono" font-size="11" font-weight="400" text-anchor="end" letter-spacing="1">WHAT I BUILD AND RUN</text></svg>
